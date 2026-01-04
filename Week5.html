@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Week 5 – Logboek Japanse Treinen</title>
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Federo&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <style>
+    /* Gestreepte achtergrond */
+    .striped-bg {
+      background: repeating-linear-gradient(
+        90deg,
+        #cfdbe5 0px,
+        #cfdbe5 30px,
+        #ffffff 30px,
+        #ffffff 60px
+      );
+    }
+  </style>
+</head>
+
+<body class="bg-[#f3efe4] text-gray-800 font-[Inter] striped-bg">
+
+<!-- NAVIGATIEBALK -->
+<nav class="w-full bg-[#7e2c16] text-white py-4 shadow-lg relative z-50">
+  <div class="max-w-6xl mx-auto flex justify-between items-center px-6">
+
+    <!-- Titel nu klikbaar -->
+    <a href="index.html" class="text-2xl font-[Federo] hover:opacity-80 transition">
+      Home | Verheyen Coby
+    </a>
+
+    <div class="relative">
+      <button
+        id="weekBtn"
+        class="px-4 py-2 bg-[#e9582c] rounded-lg hover:bg-[#f2e283] hover:text-[#7e2c16] transition font-medium"
+      >
+        Weken
+      </button>
+
+     <!-- Dropdown menu -->
+      <div
+        id="dropdown"
+        class="dropdown-content absolute right-0 mt-2 w-56 bg-white rounded-2xl shadow-xl border border-gray-200 hidden">
+        <ul class="py-2" id="list">
+          <li><a href="week1.html" class="block px-4 py-3 rounded-lg text-gray-700 hover:bg-[#f2e283] hover:text-[#7e2c16]">Week 1</a></li>
+          <li><a href="week2.html" class="block px-4 py-3 rounded-lg text-gray-700 hover:bg-[#f2e283] hover:text-[#7e2c16]">Week 2</a></li>
+          <li><a href="week3.html" class="block px-4 py-3 rounded-lg text-gray-700 hover:bg-[#f2e283] hover:text-[#7e2c16]">Week 3</a></li>
+          <li><a href="week4.html" class="block px-4 py-3 rounded-lg text-gray-700 hover:bg-[#f2e283] hover:text-[#7e2c16]">Week 4</a></li>
+          <li><a href="week5.html" class="block px-4 py-3 rounded-lg text-gray-700 hover:bg-[#f2e283] hover:text-[#7e2c16]">Week 5</a></li>
+          <li><a href="week6.html" class="block px-4 py-3 rounded-lg text-gray-700 hover:bg-[#f2e283] hover:text-[#7e2c16]">Week 6</a></li>
+          <li><a href="week7.html" class="block px-4 py-3 rounded-lg text-gray-700 hover:bg-[#f2e283] hover:text-[#7e2c16]">Week 7</a></li>
+          <li><a href="week8.html" class="block px-4 py-3 rounded-lg text-gray-700 hover:bg-[#f2e283] hover:text-[#7e2c16]">Week 8</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</nav>
+
+
+  <!-- CONTENT VLAK -->
+  <main class="max-w-4xl mx-auto mt-16 mb-20">
+
+    <div class="bg-[#f3efe4] rounded-3xl shadow-2xl p-10 md:p-14 border border-[#7e2c16]/20">
+
+      <!-- Titel -->
+      <h1 class="text-5xl font-[Federo] text-[#7e2c16] mb-6">
+        Week 5 – 
+      </h1>
+
+      <!-- Paragraaf 1 -->
+      <p class="text-lg leading-relaxed mb-8">
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. In Japan is het spoorwegsysteem
+        een essentieel onderdeel van de cultuur, technologie en het dagelijkse ritme van miljoenen
+        reizigers. Deze week onderzocht ik de algemene structuur, geschiedenis en invloed van
+        de Japanse treinwereld.
+      </p>
+
+      <!-- Tussentitel -->
+      <h2 class="text-3xl font-[Federo] text-[#7e2c16] mb-4">
+        Eerste Observaties
+      </h2>
+
+      <!-- Paragraaf 2 -->
+      <p class="text-lg leading-relaxed mb-8">
+        Vestibulum accumsan felis sit amet ex elementum, et varius est luctus. De punctualiteit,
+        vormgeving van de stations, en de organisatie rondom reizigersstromen sprongen meteen in het oog.
+        Ook viel de opvallende stilte in de coupés op: reizigers gedragen zich beleefd en rustig.
+      </p>
+
+      <!-- Foto met bruine rand -->
+      <div class="border-8 border-[#7e2c16] rounded-lg shadow-xl mb-10">
+        <img src="img/week1foto.jpg"
+             alt="Japanse trein week 1"
+             class="w-full h-[260px] object-cover rounded">
+      </div>
+
+      <!-- Tussentitel -->
+      <h2 class="text-3xl font-[Federo] text-[#7e2c16] mb-4">
+        Analyse van de Spoorwegen
+      </h2>
+
+      <!-- Paragraaf 3 -->
+      <p class="text-lg leading-relaxed mb-8">
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer auctor, nibh id
+        blandit commodo, orci arcu malesuada arcu, vitae facilisis dui sem at sapien.
+        In Japan wordt elke meter spoor zorgvuldig gepland om een perfecte balans te houden
+        tussen capaciteit, veiligheid en snelheid.
+      </p>
+
+      <!-- Tweede foto -->
+      <div class="border-8 border-[#7e2c16] rounded-lg shadow-xl mb-10">
+        <img src="img/week1foto2.jpg"
+             alt="Trein observatie"
+             class="w-full h-[260px] object-cover rounded">
+      </div>
+
+      <!-- Laatste tekst -->
+      <p class="text-lg leading-relaxed">
+        Suspendisse semper lectus mi, nec faucibus massa viverra non. Deze inzichten vormen
+        de basis voor verdere observaties in de komende weken.
+      </p>
+    </div>
+
+  </main>
+
+  <script src="script.js"></script>
+
+</body>
+</html>

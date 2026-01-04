@@ -1,0 +1,15 @@
+.dropdown-content {
+      display: none;
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.35s ease;
+    }
+
+    .dropdown-open {
+      display: block;
+      max-height: 600px;
+    }
+
+.hidden {
+  display: none;
+}
